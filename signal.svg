@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="238" viewBox="0 0 1000 238">
+<title>Suraj Pandey — Speech processing and web development</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#110f27"/><stop offset=".6" stop-color="#251858"/><stop offset="1" stop-color="#09234b"/></linearGradient>
+<linearGradient id="wave"><stop stop-color="#a576ff"/><stop offset=".45" stop-color="#c19aff"/><stop offset=".75" stop-color="#578fff"/><stop offset="1" stop-color="#65f4ff"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#aaaaff" opacity=".23"/></pattern>
+</defs>
+<style>@keyframes flow{to{transform:translateY(-9px)}}@media(prefers-reduced-motion:no-preference){.signal{animation:flow 3s ease-in-out infinite alternate}}</style>
+<rect width="1000" height="238" rx="18" fill="url(#bg)"/>
+<rect x="516" width="472" height="238" fill="url(#grid)"/>
+<g fill="none" stroke="url(#wave)" stroke-width="1.7" class="signal">
+<path d="M490 120.75 C580 98 585 26 663 109 S744 254 800 138 S867 -53 919 107 Q950 168 980 124"/>
+<path d="M490 121 C580 100 585 30 663 110 S744 248 800 137 S867 -46 919 108 Q950 166 980 124"/>
+<path d="M490 121.25 C580 102 585 34 663 111 S744 242 800 136 S867 -39 919 109 Q950 164 980 124"/>
+<path d="M490 121.5 C580 104 585 38 663 112 S744 236 800 135 S867 -32 919 110 Q950 162 980 124"/>
+<path d="M490 121.75 C580 106 585 42 663 113 S744 230 800 134 S867 -25 919 111 Q950 160 980 124"/>
+<path d="M490 122 C580 108 585 46 663 114 S744 224 800 133 S867 -18 919 112 Q950 158 980 124"/>
+<path d="M490 122.25 C580 110 585 50 663 115 S744 218 800 132 S867 -11 919 113 Q950 156 980 124"/>
+<path d="M490 122.5 C580 112 585 54 663 116 S744 212 800 131 S867 -4 919 114 Q950 154 980 124"/>
+<path d="M490 122.75 C580 114 585 58 663 117 S744 206 800 130 S867 3 919 115 Q950 152 980 124"/>
+<path d="M490 123 C580 116 585 62 663 118 S744 200 800 129 S867 10 919 116 Q950 150 980 124"/>
+<path d="M490 123.25 C580 118 585 66 663 119 S744 194 800 128 S867 17 919 117 Q950 148 980 124"/>
+<path d="M490 123.5 C580 120 585 70 663 120 S744 188 800 127 S867 24 919 118 Q950 146 980 124"/>
+<path d="M490 123.75 C580 122 585 74 663 121 S744 182 800 126 S867 31 919 119 Q950 144 980 124"/>
+<path d="M490 124 C580 124 585 78 663 122 S744 176 800 125 S867 38 919 120 Q950 142 980 124"/>
+<path d="M490 124.25 C580 126 585 82 663 123 S744 170 800 124 S867 45 919 121 Q950 140 980 124"/>
+<path d="M490 124.5 C580 128 585 86 663 124 S744 164 800 123 S867 52 919 122 Q950 138 980 124"/>
+<path d="M490 124.75 C580 130 585 90 663 125 S744 158 800 122 S867 59 919 123 Q950 136 980 124"/>
+<path d="M490 125 C580 132 585 94 663 126 S744 152 800 121 S867 66 919 124 Q950 134 980 124"/>
+<path d="M490 125.25 C580 134 585 98 663 127 S744 146 800 120 S867 73 919 125 Q950 132 980 124"/>
+<path d="M490 125.5 C580 136 585 102 663 128 S744 140 800 119 S867 80 919 126 Q950 130 980 124"/>
+<path d="M490 125.75 C580 138 585 106 663 129 S744 134 800 118 S867 87 919 127 Q950 128 980 124"/>
+<path d="M490 126 C580 140 585 110 663 130 S744 128 800 117 S867 94 919 128 Q950 126 980 124"/>
+<path d="M490 126.25 C580 142 585 114 663 131 S744 122 800 116 S867 101 919 129 Q950 124 980 124"/>
+<path d="M490 126.5 C580 144 585 118 663 132 S744 116 800 115 S867 108 919 130 Q950 122 980 124"/>
+<path d="M490 126.75 C580 146 585 122 663 133 S744 110 800 114 S867 115 919 131 Q950 120 980 124"/>
+<path d="M490 127 C580 148 585 126 663 134 S744 104 800 113 S867 122 919 132 Q950 118 980 124"/>
+<path d="M490 127.25 C580 150 585 130 663 135 S744 98 800 112 S867 129 919 133 Q950 116 980 124"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif"><text x="48" y="62" font-family="monospace" font-weight="bold" font-size="18" letter-spacing="3" fill="#85dfff">&lt;SP /&gt;</text>
+<text x="45" y="139" font-size="62" font-weight="700" letter-spacing="-2" fill="white">Suraj Pandey</text>
+<text x="49" y="186" font-size="21" fill="#d9d7ff">Speech processing  ·  Web development</text></g>
+</svg>
