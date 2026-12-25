@@ -1,14 +1,15 @@
-<h1 align="center">Suraj Pandey</h1>
-<p align="center"><strong>Speech processing &nbsp;·&nbsp; Web development</strong></p>
+<img src="./signal.svg" width="100%" alt="Suraj Pandey — Speech processing and web development">
+
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-244764?style=for-the-badge&logo=python&logoColor=FFD343" alt="Python">
-  <img src="https://img.shields.io/badge/JavaScript-242938?style=for-the-badge&logo=javascript" alt="JavaScript">
+  <img src="https://skillicons.dev/icons?i=py,js,html,css,java,git,linux&theme=dark" width="302" alt="Python, JavaScript, HTML, CSS, Java, Git and Linux">
 </p>
 
-### How do you compare two voices speaking at different speeds?
+<p align="center">Currently learning <strong>Spring Boot</strong> for Java web applications.</p>
 
-That’s the question behind my [Sanskrit pronunciation scorer](https://github.com/samsuraj9179-ship-it/Sanskrit-Pronunciation-Assessment-System). It turns short slices of speech into acoustic features (MFCCs), then uses dynamic time warping to line up the sounds before scoring the pronunciation.
+### [Sanskrit Pronunciation Assessment](https://github.com/samsuraj9179-ship-it/Sanskrit-Pronunciation-Assessment-System)
 
-### Everyday tools
+**How do you compare two recordings when one speaker talks faster?**
+
+My Python tool extracts acoustic features (MFCCs) from short slices of each recording. Dynamic time warping then aligns the sounds so the tool can score pronunciation even when the timing differs.
 
 [**Task Manager**](https://github.com/samsuraj9179-ship-it/task-manager) &nbsp; · &nbsp; [**Expense Tracker**](https://github.com/samsuraj9179-ship-it/expense-tracker) &nbsp; · &nbsp; [**Weather App**](https://github.com/samsuraj9179-ship-it/weather-app)
